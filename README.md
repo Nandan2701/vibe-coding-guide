@@ -21,10 +21,3 @@ This repository will guide you step-by-step through the exact folders and files 
 7. **Isolated Execution:** You execute **one task at a time**. You instruct the AI to adopt a specific persona (e.g., "Act as the Frontend Developer") and complete *only* that task from the `task.md`.
 
 ---
-
-### Core Philosophy: Motion vs. Progress
-Founders fail when they spend 90% of their time in "Motion" and 10% in "Progress." 
-*   **Motion** is planning, researching tech stacks, or building in a vacuum. It feels like work, but it's safe.
-*   **Progress** is shipping code, getting a user, getting rejected, or generating real signal. It is dangerous and uncomfortable.
-
-**Use this guide to minimize motion and maximize progress.** Let's get started. Dive into `01-The-Agents` to build your team.
